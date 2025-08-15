@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Work From Home With AI — Training Included</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn simple AI tasks from home. Training included. No experience needed. Limited spots.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Work From Home With AI — Training Included">
+  <meta property="og:description" content="Learn simple AI tasks from home. Training included. No experience needed.">
+  <meta property="og:type" content="website">
+  <style>
+    :root { --bg:#0b0f17; --card:#101726; --muted:#7e8aa3; --text:#eaf1ff; --accent:#4ade80; --accent2:#22c55e; --danger:#ef4444;}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--text);background:radial-gradient(1200px 800px at 70% -10%,#1e293b00,#0b0f17 60%),var(--bg)}
+    a{text-decoration:none;color:inherit}
+    .wrap{max-width:1120px;margin:0 auto;padding:24px}
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding:32px 0}
+    .badge{display:inline-block;padding:6px 10px;border:1px solid #233047;border-radius:999px;color:#9fb2d4;font-size:12px;letter-spacing:.2px}
+    h1{font-size:38px;line-height:1.05;margin:14px 0 10px}
+    .lead{font-size:18px;color:#cbd5e1;margin:6px 0 18px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 18px;border-radius:12px;font-weight:700;transition:transform .04s ease,filter .2s ease}
+    .btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#05210f}
+    .btn-ghost{border:1px solid #233047;color:#c8d5ee;background:#0f172a}
+    .secure{display:flex;gap:10px;align-items:center;color:#9fb2d4;font-size:12px;margin-top:8px}
+    .hero-card{background:linear-gradient(180deg,#0f172a,#0b1220 60%);border:1px solid #1f2a3d;border-radius:16px;padding:18px}
+    .hero-card ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+    .hero-card li{display:flex;gap:10px;align-items:flex-start}
+    .tick{width:18px;height:18px;border-radius:6px;background:linear-gradient(90deg,var(--accent),var(--accent2));display:inline-grid;place-items:center;color:#06331a;font-size:14px;font-weight:800}
+    .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+    .stat{background:var(--card);border:1px solid #1f2a3d;border-radius:14px;padding:14px}
+    .stat b{display:block;font-size:22px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--card);border:1px solid #1f2a3d;border-radius:14px;padding:18px}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .social{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .avatar{width:32px;height:32px;border-radius:50%;background:#1e293b}
+    .notice{font-size:12px;color:#9fb2d4;margin-top:8px}
+    .faq{display:grid;gap:14px;margin-top:8px}
+    details{background:var(--card);border:1px solid #1f2a3d;border-radius:12px;padding:12px}
+    summary{cursor:pointer;font-weight:700}
+    .footer{margin:34px 0 10px;color:#7e8aa3;font-size:12px}
+    .pulse{animation:pulse 1.4s ease-in-out infinite}
+    @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.35)}50%{box-shadow:0 0 0 12px rgba(34,197,94,0)}}
+    @media(max-width:960px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="badge">Limited placements open</div>
+    <div class="hero">
+      <div>
+        <h1>Work From Home With AI</h1>
+        <p class="lead">Training included. No experience needed. Start in days, not months.</p>
+        <div class="cta">
+          <a class="btn btn-primary pulse" href="https://1d5785-18qcsbk38pgsdqhyud9.hop.clickbank.net" rel="nofollow noopener">Get Instant Access</a>
+          <a class="btn btn-ghost" href="#how-it-works">See How It Works</a>
+        </div>
+        <div class="secure">
+          <span>✔ Secure checkout via ClickBank</span>
+          <span>•</span>
+          <span>30-day refund from retailer</span>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <b>What you get today</b>
+        <ul>
+          <li><span class="tick">✓</span><span>Step-by-step lessons on simple AI tasks</span></li>
+          <li><span class="tick">✓</span><span>Templates for fast results</span></li>
+          <li><span class="tick">✓</span><span>Private member area and updates</span></li>
+          <li><span class="tick">✓</span><span>Email support from the vendor</span></li>
+        </ul>
+        <div class="cta" style="margin-top:14px">
+          <a class="btn btn-primary" href="https://1d5785-18qcsbk38pgsdqhyud9.hop.clickbank.net" rel="nofollow noopener">Start Now</a>
+        </div>
+        <div class="notice">Affiliate disclosure. The page owner receives a commission from purchases made through links.</div>
+      </aside>
+    </div>
+
+    <div class="strip" id="how-it-works">
+      <div class="stat"><b>1. Learn</b><span class="muted">Watch short lessons. Follow clear steps.</span></div>
+      <div class="stat"><b>2. Practice</b><span class="muted">Use templates to complete tasks.</span></div>
+      <div class="stat"><b>3. Apply</b><span class="muted">Match tasks to real offers.</span></div>
+      <div class="stat"><b>4. Earn</b><span class="muted">Repeat and scale with new tasks.</span></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid">
+      <div class="card">
+        <h3>Why this works</h3>
+        <ul>
+          <li>Short lessons reduce overwhelm</li>
+          <li>Checklists remove guesswork</li>
+          <li>Clear actions for each day</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Who this is for</h3>
+        <ul>
+          <li>Beginners who want a simple plan</li>
+          <li>Busy parents or students</li>
+          <li>Anyone with a laptop and Wi-Fi</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What you will do</h3>
+        <ul>
+          <li>Use AI tools to complete small tasks</li>
+          <li>Follow proven templates</li>
+          <li>Track progress in a simple sheet</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:16px">
+      <h3>Results vary</h3>
+      <p class="notice">No guarantee of income. Your results depend on your effort and market factors. Training is for education.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://1d5785-18qcsbk38pgsdqhyud9.hop.clickbank.net" rel="nofollow noopener">Claim Your Spot</a>
+        <a class="btn btn-ghost" href="https://1d5785-18qcsbk38pgsdqhyud9.hop.clickbank.net" rel="nofollow noopener">Learn More</a>
+      </div>
+    </section>
+
+    <section class="grid" style="margin-top:16px">
+      <div class="card">
+        <h3>What students say</h3>
+        <div class="social">
+          <span class="avatar"></span><span>“Lessons are short and clear.” — M.</span>
+        </div>
+        <div class="social">
+          <span class="avatar"></span><span>“Templates saved hours.” — R.</span>
+        </div>
+        <div class="social">
+          <span class="avatar"></span><span>“Started part-time in a week.” — T.</span>
+        </div>
+        <p class="notice">Individual experiences differ.</p>
+      </div>
+      <div class="card">
+        <h3>FAQ</h3>
+        <div class="faq">
+          <details>
+            <summary>Do I need prior experience</summary>
+            <p>No. Lessons start from zero.</p>
+          </details>
+          <details>
+            <summary>How fast can I start</summary>
+            <p>Most users begin within a few days.</p>
+          </details>
+          <details>
+            <summary>What tools are used</summary>
+            <p>Popular AI apps with free tiers when possible.</p>
+          </details>
+          <details>
+            <summary>Refunds</summary>
+            <p>Handled by ClickBank under their policy.</p>
+          </details>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Ready to begin</h3>
+        <p>Join the training and follow a simple daily plan.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://1d5785-18qcsbk38pgsdqhyud9.hop.clickbank.net" rel="nofollow noopener">Enroll Now</a>
+        </div>
+        <p class="notice">You will be redirected to the official offer page.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <div>
+      © <span id="y"></span> Your Brand. All rights reserved.
+      <span> • </span>
+      <a href="#disclaimer">Disclaimer</a>
+      <span> • </span>
+      <a href="#privacy">Privacy</a>
+    </div>
+    <div id="disclaimer" class="notice" style="margin-top:8px">
+      This page promotes a third-party offer as an affiliate. We receive a commission from purchases. Income is not guaranteed.
+    </div>
+    <div id="privacy" class="notice">
+      We do not collect personal data on this page.
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
